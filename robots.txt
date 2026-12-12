@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jooyoul77.github.io/saju-tarot/sitemap.xml
