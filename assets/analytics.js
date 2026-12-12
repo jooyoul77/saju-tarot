@@ -6,7 +6,9 @@ var NS = "sajutarot1212";
 var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfsfvYZDMdRAwhRl64ecG3Iy95n1FDAu4j20hH2AJ-GjD10YQ/formResponse";
 var ENTRY = "entry.363fe9b4";
 
+var KEYMAP = { pv: "visit" };
 function ping(path) {
+  path = KEYMAP[path] || path;
   try { (new Image()).src = "https://abacus.jasoncameron.dev/hit/" + NS + "/" + path + "?t=" + Date.now(); } catch (e) {}
 }
 
